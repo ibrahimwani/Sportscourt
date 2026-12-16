@@ -1,6 +1,12 @@
 # Sports Court Booking App
 MySQL database project for sports venues, courts, players and bookings. Scripts follow Chapter 5 of the project report.
 
+## Entity relationship diagram
+
+![ER diagram showing the Venue, Court, Player and Booking entities](docs/er-diagram.png)
+
+Each court belongs to one venue. Each booking links one player to one court. Over time, a player can book several courts, and a court can serve several players. Figure 4.4 appears on page 15 of the project report.
+
 ## Run the project
 From this directory, open the MySQL command-line client on a running MySQL 8.0.16+ server. Use a fresh database name sports_court_booking. Run these commands in order:
 
